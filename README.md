@@ -18,7 +18,7 @@ Stacker is shared as source code, which you build on your own Mac with one comma
 4. Drag the unzipped folder onto the Terminal window after typing `cd ` (with a space), press Return, then run:
 
    ```
-   ./build.sh
+   bash build.sh
    ```
 
 5. When macOS asks, open **System Settings → Privacy & Security → Accessibility** and turn on **Stacker**. Moving other apps' windows needs this permission.
@@ -51,7 +51,7 @@ Stacker needs Accessibility permission only to move and resize other apps' windo
 
 ## Rebuilding
 
-Run `./build.sh` again after any change. It replaces the installed app and asks for Accessibility access again, because each build has a new signature.
+Run `bash build.sh` again after any change. It replaces the installed app and asks for Accessibility access again, because each build has a new signature.
 
 ## Contributing
 
